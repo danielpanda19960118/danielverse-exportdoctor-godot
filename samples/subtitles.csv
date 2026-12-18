@@ -1,0 +1,6 @@
+start,end,speaker,text
+0.0,3.0,Narrator,Before you export check the details.
+3.2,6.2,Mira,Missing translations are easy to miss.
+6.4,7.4,Mira,This line is intentionally far too fast for comfortable reading.
+7.6,11.0,Narrator,"This sample line is deliberately longer than forty-two characters."
+11.2,14.2,,The speaker name is missing on this line.

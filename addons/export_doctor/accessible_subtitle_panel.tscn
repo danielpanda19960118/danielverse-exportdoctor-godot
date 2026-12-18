@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://addons/export_doctor/accessible_subtitle_panel.gd" id="1_panel"]
+
+[node name="AccessibleSubtitlePanel" type="PanelContainer"]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 160.0
+offset_top = -150.0
+offset_right = -160.0
+offset_bottom = -36.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("1_panel")
+speaker = "Narrator"
+subtitle_text = "Accessible subtitles stay readable at large sizes."
+font_size = 28
+background_opacity = 0.78
+high_contrast = true
+show_speaker = true
+max_panel_width = 960

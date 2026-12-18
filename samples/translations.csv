@@ -1,0 +1,6 @@
+key,en,es,fr,de
+menu.play,Play,Jugar,Jouer,Spielen
+menu.settings,Settings,Ajustes,Parametres,Einstellungen
+hud.coins,Coins: {count},Monedas: {count},Pieces : {count},Muenzen
+quest.complete,Quest complete,Mision completada,,Aufgabe abgeschlossen
+dialogue.greeting,"Hello, {name}.","Hola, {name}.","Bonjour, {name}.","Hallo, {name}."
